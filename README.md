@@ -16,10 +16,12 @@ anomaly spotting for managers) but never approves refunds, rejects returns, or
 changes financial records on its own — every money- or inventory-affecting
 action requires a human decision from an authorised manager.
 
-> **Status:** this repository currently contains the project foundation only
-> (structure, docs, tooling scaffolding). No application code has been written
-> yet. See [`docs/roadmap.md`](docs/roadmap.md) for the phased build plan and
-> current progress.
+> **Status:** Phase 1 (product requirements, user stories & acceptance
+> criteria) is complete — see
+> [`docs/phase1-product-requirements.md`](docs/phase1-product-requirements.md).
+> No application code has been written yet. See
+> [`docs/roadmap.md`](docs/roadmap.md) for the phased build plan and current
+> progress.
 
 ## Why a separate repository
 

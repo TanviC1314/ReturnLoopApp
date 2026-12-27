@@ -3,7 +3,8 @@
 ReturnLoop is built in ten phases. Each phase is implemented, tested and
 documented, with its own review before the next phase starts.
 
-- [ ] **Phase 1 — Product requirements, user stories & acceptance criteria**
+- [x] **Phase 1 — Product requirements, user stories & acceptance criteria**
+  — see [`docs/phase1-product-requirements.md`](phase1-product-requirements.md)
 - [ ] **Phase 2 — System architecture, database schema & API specification**
 - [ ] **Phase 3 — UI/UX design & navigation** (customer + manager)
 - [ ] **Phase 4 — Backend implementation & authentication**
@@ -16,6 +17,9 @@ documented, with its own review before the next phase starts.
 
 ## Current state
 
-This repository currently has the project foundation only: folder structure,
-README, contributing guide, and environment/doc scaffolding. No phase has
-been started yet.
+Phase 1 is complete: product requirements, personas, scope, non-functional
+requirements, user stories with acceptance criteria (customer, manager, AI
+assistant, accessibility), and phase dependencies/milestones are documented
+in [`docs/phase1-product-requirements.md`](phase1-product-requirements.md).
+No application code exists yet — Phase 2 (architecture, schema, API spec) is
+next, pending approval.
